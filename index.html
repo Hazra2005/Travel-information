@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+    <title>Travel Website</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: rgb(96, 202, 173); /* Apply background color directly */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Ensure the body takes up at least the full viewport height */
+        }
+
+        .container {
+            flex: 1; /* Allow the container to grow and take up available space */
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #004d40;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: Center;
+            border-bottom: #bbb 1px solid;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .content {
+            padding: 2rem;
+            background: #dfa3e4;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .content h2 {
+            color: #004d40;
+            border-bottom: 2px solid #004d40;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .content p {
+            margin: 0 0 1rem;
+            line-height: 1.8;
+        }
+
+        .content ul {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+
+        .content ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .content ul li strong {
+            color: #004d40;
+        }
+
+        /* Marquee Styling */
+        marquee {
+            background: #7cc0cf;
+            padding: 1rem;
+            font-style: italic;
+            color: #333;
+        }
+
+        /* Image Gallery Styling */
+        .photo-gallery {
+            display: flex;
+            justify-content: center; /* Center align the images horizontally */
+            gap: 1rem; /* Space between images */
+            flex-wrap: wrap; /* Allow wrapping on smaller screens */
+            padding: 2rem 0; /* Space above and below the gallery */
+        }
+
+        .photo-gallery img {
+            width: 200px; /* Set a fixed width */
+            height: 200px; /* Set a fixed height */
+            object-fit: cover; /* Maintain aspect ratio while covering the element */
+            border-radius: 8px; /* Optional: rounded corners */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: shadow for better appearance */
+        }
+
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #004d40;
+            color: #fff;
+            font-size: 0.875rem;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Explore the Great India with Us</h1>
+        <nav>
+            <ul>
+                <li><i class="fas fa-home"></i>&nbsp;
+				<a href="index.html">Home</a></li>
+                <li><i class="fas fa-map-marker-alt">&nbsp;</i><a href="Destination.html" target="_blank">Destinations</a></li>
+                <li><i class="fas fa-plane-departure">&nbsp;</i><a href="https://www.makemytrip.com/" target="_blank">Flight Booking</a></li>
+				                <li><i class="fas fa-train">&nbsp;</i><a href="https://www.irctc.co.in/nget/train-search" target="_blank">Train Booking</a></li>
+                                <li><i class="fas fa-info-circle">&nbsp;</i><a href="About us.html" target="_blank">About Us</a></li>
+                <li><i class="fas fa-phone">&nbsp;</i><a href="contact.html" target="_blank">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2 style="color: rgb(252, 4, 4); text-align: center;">Welcome to Your Next Adventure</h2>
+        <h4 style="color: rgb(0, 21, 255); text-align: center;">Discover amazing places and start planning your next trip today!</h4>
+    </section>
+
+    <marquee width="100%" behavior="scroll" direction="left" bgcolor="LightSkyBlue">
+        “We travel, some of us forever, to seek other states, other lives, other souls.” – Anais Nin
+        &nbsp; “Remember that happiness is a way of travel – not a destination.” – Roy M. Goodman  &nbsp; “We travel, some of us forever, to seek other states, other lives, other souls.” – Anais Nin
+    </marquee>
+
+    <div class="photo-gallery">
+        <img src="pexels-mohamedelaminemsiouri-2108845.jpg" alt="Photo 1">
+        <img src="pexels-te-lensfix-380994-1371360.jpg" alt="Photo 2">
+        <img src="istockphoto-155439315-612x612.jpg" alt="Photo 3">
+        <img src="image4.jpg" alt="Photo 4">
+        <img src="image5.jpg" alt="Photo 5">
+    </div>
+
+    <section id="destinations">
+        <h2><u>India Popular Destinations</u></h2>
+        <div class="destination">
+            <h3>Sundarbans</h3>
+            <p>World Lergest Mangrove Forest...Here we Find The Royal Bengal Tiger</p>
+        </div>
+        <div class="destination">
+            <h3>Kashmir</h3>
+            <p>Experience the hustle and bustle of the Big Apple and its iconic landmarks.</p>
+        </div>
+        <div class="destination">
+            <h3>Ladakh</h3>
+            <p>"Ladakh is a land so uniquely beautiful that it fascinates travelers from far-off nations"</p>
+        </div>
+        <a href="Destination.html" target ="blank">SHOW MORE</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are passionate about travel and dedicated to helping you find the perfect getaway.</p>
+        <a href="About us.html" target="_blank">SHOW MORE</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <a href="contact.html" target="_blank">Click Here For Contact Details</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Next Adventure. All rights reserved.<br> Developed by Anusankar & Munna</p>
+    </footer>
+	
+</body>
+</html>
